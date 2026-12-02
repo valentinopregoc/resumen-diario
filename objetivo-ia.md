@@ -87,3 +87,4 @@ A phone-first morning dashboard that feels like a native app:
 2026-11-27 · Step 1 · repeated
 2026-11-30 · Step 1 · repeated
 2026-12-01 · Step 1 · repeated
+2026-12-02 · Step 1 · repeated
